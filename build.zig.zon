@@ -1,0 +1,49 @@
+.{
+    .name = .zig_engine,
+    .fingerprint = 0xa4f8c10adbbf5e32,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.15.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+    .dependencies = .{
+
+        .zgui = .{
+            .url = "https://github.com/zig-gamedev/zgui/archive/main.tar.gz",
+            .hash = "zgui-0.6.0-dev--L6sZKkSbgCUBXLVfwJDPpMkETz7ll-mmQYQae-nMxjt",
+        },
+        .zmath = .{
+            .url = "https://github.com/zig-gamedev/zmath/archive/main.tar.gz",
+            .hash = "zmath-0.11.0-dev-wjwivdMsAwD-xaLj76YHUq3t9JDH-X16xuMTmnDzqbu2",
+        },
+
+        .zmesh = .{
+            .url = "https://github.com/zig-gamedev/zmesh/archive/main.tar.gz",
+            .hash = "zmesh-0.11.0-dev-oO3A5lKRCgCGK8Krro4Rj_F_MhO8LT487re5u_DNIzvl",
+        },
+        .zflecs = .{
+            .url = "https://github.com/zig-gamedev/zflecs/archive/main.tar.gz",
+            .hash = "zflecs-0.2.0-dev-1PN3ysolPAABJMgsIgYPrs0G278g-f7mCt9kNG9IMq8V",
+        },
+        .zjobs = .{
+            .url = "https://github.com/zig-gamedev/zjobs/archive/main.tar.gz",
+            .hash = "zjobs-0.3.0-dev-59uaZnLQAADzoTY5yTgmOT1rrD86fMTQmPvj4ksZl-XK",
+        },
+        .zphysics = .{
+            .url = "https://github.com/zig-gamedev/zphysics/archive/main.tar.gz",
+            .hash = "zphysics-0.2.0-dev-nZDEANvfQgD04nOPqL9KMokfgjzs_wPtHpoLscZScaOa",
+        },
+        .zaudio = .{
+            .url = "https://github.com/zig-gamedev/zaudio/archive/main.tar.gz",
+            .hash = "zaudio-0.11.0-dev-_M-91uMxQQAWK02Oofoq8EFtqHwcSrJ-ISYEkcPJvViz",
+        },
+        .ztracy = .{
+            .url = "https://github.com/zig-gamedev/ztracy/archive/main.tar.gz",
+            .hash = "ztracy-0.14.0-dev-zHJSqzUHGQAmhJybhlwtl1QKevUBw4M5YKZqPfWx2y99",
+        },
+
+        // Local vendor raylib is used instead
+    },
+}
